@@ -1,6 +1,23 @@
 {
   "version": 1,
-  "lastCommit": null,
-  "generatedAt": null,
-  "entries": {}
+  "lastCommit": "e593257b2e1e364c5c996c99783b286fc041a4ed",
+  "generatedAt": "2026-12-13T21:57:40Z",
+  "entries": {
+    "entries/2019-09-giving-a-dead-rabbit-a-new-brain.md": {
+      "sha": "cba13ee2ca76e5a46f072bb972e89209cccf8aa807b650dfc37fcecb9f2ceb3e",
+      "locked": false
+    },
+    "entries/2019-10-teaching-the-rabbit-to-listen.md": {
+      "sha": "ddb6a8053fa74f569dce23b2baea517ea7264432921f561044d975952247ebb9",
+      "locked": false
+    },
+    "entries/2019-11-sixty-three-beeps-and-a-drop-zone.md": {
+      "sha": "421a175c7db8cbe20a83cf72cbc26ad1343d2f0ae850c51d3fc7ce83597838f8",
+      "locked": false
+    },
+    "entries/2020-01-send-to-rabbit.md": {
+      "sha": "f7c6d171ef24622c17f78cd2a6cef5d3b51b92fbf07cc696c60fa89b264e6c40",
+      "locked": false
+    }
+  }
 }
