@@ -3,7 +3,7 @@ title: "Giving a dead rabbit a new brain"
 date: 2019-09-29
 summary: "A broken Nabaztag gets an ESP8266, a sound player and a pile of beeps."
 tags: ["project", "hardware"]
-status: "draft"
+status: "published"
 period:
   from: 2019-08-21
   to: 2019-09-29

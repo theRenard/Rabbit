@@ -4,20 +4,16 @@
   "generatedAt": "2026-12-13T21:57:40Z",
   "entries": {
     "entries/2019-09-giving-a-dead-rabbit-a-new-brain.md": {
-      "sha": "cba13ee2ca76e5a46f072bb972e89209cccf8aa807b650dfc37fcecb9f2ceb3e",
-      "locked": false
+      "sha256": "746f11604a03dd42d6a2f3040f7463e3be31c4d6e3df9b9b458d5075d382f720"
     },
     "entries/2019-10-teaching-the-rabbit-to-listen.md": {
-      "sha": "ddb6a8053fa74f569dce23b2baea517ea7264432921f561044d975952247ebb9",
-      "locked": false
+      "sha256": "3f73a5b9b129c02f59ce1bafd1711dae7f2b5df51c1a609abb0591e862a775b0"
     },
     "entries/2019-11-sixty-three-beeps-and-a-drop-zone.md": {
-      "sha": "421a175c7db8cbe20a83cf72cbc26ad1343d2f0ae850c51d3fc7ce83597838f8",
-      "locked": false
+      "sha256": "1f0cbb34b8077d2de678fe617092cbfca3eab38dcf29d257229e5176fca814a0"
     },
     "entries/2020-01-send-to-rabbit.md": {
-      "sha": "f7c6d171ef24622c17f78cd2a6cef5d3b51b92fbf07cc696c60fa89b264e6c40",
-      "locked": false
+      "sha256": "6b13aa9381ef86837785cc173cc79d64690277dc070a2e19ccfb1b088751cc78"
     }
   }
 }

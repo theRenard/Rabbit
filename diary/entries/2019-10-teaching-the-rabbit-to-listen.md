@@ -3,7 +3,7 @@ title: "Teaching the rabbit to listen"
 date: 2019-10-27
 summary: "The firmware stops playing tracks on a timer and starts obeying JSON messages that arrive over WiFi and MQTT."
 tags: ["project", "firmware"]
-status: "draft"
+status: "published"
 period:
   from: 2019-10-19
   to: 2019-10-27

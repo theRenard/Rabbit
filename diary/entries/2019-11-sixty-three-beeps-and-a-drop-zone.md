@@ -3,7 +3,7 @@ title: "Sixty-three beeps and a drop zone"
 date: 2019-11-05
 summary: "A Vue app appears: a grid of sounds to click, drag and chain into a sequence."
 tags: ["project", "frontend"]
-status: "draft"
+status: "published"
 period:
   from: 2019-11-02
   to: 2019-11-05

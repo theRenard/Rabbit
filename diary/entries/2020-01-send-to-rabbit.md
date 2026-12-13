@@ -3,7 +3,7 @@ title: "Send to Rabbit"
 date: 2020-01-28
 summary: "The page learns to pick a color, preview the sequence and publish it to the rabbit over MQTT, and the project gets its README."
 tags: ["project", "frontend"]
-status: "draft"
+status: "published"
 period:
   from: 2020-01-28
   to: 2020-01-28
